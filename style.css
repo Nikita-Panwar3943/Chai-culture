@@ -1,0 +1,163 @@
+/* ===== Base Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Background ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #4a3828, #1f1a17);
+  color: #f5f0e6;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Container ===== */
+.container {
+  text-align: center;
+  padding: 2.5rem;
+  max-width: 420px;
+}
+
+/* ===== Logo ===== */
+.logo {
+  width: 120px;
+  margin-bottom: 1.5rem;
+  filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.3));
+}
+
+/* ===== Headline ===== */
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: #d4af37;
+  margin-bottom: 1rem;
+}
+
+/* ===== Description ===== */
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #e8dcc8;
+  margin-bottom: 1.5rem;
+}
+
+/* ===== Launch Badge ===== */
+.launch-badge {
+  display: inline-block;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+}
+
+/* ===== Form ===== */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.signup-form input {
+  padding: 0.7rem;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+.signup-form button {
+  padding: 0.7rem;
+  background: linear-gradient(135deg, #d4af37, #b8962e);
+  border: none;
+  color: #1f1a17;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.signup-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+/* ===== Socials ===== */
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.socials a {
+  color: #e8dcc8;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.3s ease;
+}
+
+.socials a:hover {
+  color: #d4af37;
+}
+
+/* ===== Animations ===== */
+.fade-in {
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.slide-up {
+  opacity: 0;
+  animation: slideUp 0.8s ease forwards;
+}
+
+.slide-down {
+  opacity: 0;
+  animation: slideDown 0.8s ease forwards;
+}
+
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Delays */
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+.delay-3 { animation-delay: 0.6s; }
+.delay-4 { animation-delay: 0.8s; }
+.delay-5 { animation-delay: 1s; }
+
+/* Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+}
